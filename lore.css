@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    border: none;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+.navbar{
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    align-items: center;
+}
+.bav{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+}
+ul,li{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+}
+.baq{
+    padding: 20px;
+    border: none;
+    border-radius: 8px;
+}
+.bar{
+    padding: 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgba(255, 149, 0, 1);
+    color: #fff;
+}
+.zagalovok{
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 109px;
+}
+.text{
+    width: 748px;
+    height: 144px;
+}
+.h_into_t{
+    font-size: 48px;
+
+}
+.para{
+    width: 748px;
+    height: 144px;
+
+}
+.p_into_p{
+    font-size: 18px;
+    color: rgba(89, 89, 90, 1);
+}
+.ppp{
+    width: 1280px;
+    height: 54px;
+}
+.up_text{
+    display: flex;
+    justify-content:center ;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.bhg{
+    width: 160px;
+    height: 63px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgba(252, 252, 253, 1);
+}
+body{
+    background-color: rgba(247, 247, 248, 1);
+}
+.img{
+   display: flex;
+   justify-content: center;
+   gap: 10px;
+   padding-top: 40px;
+}
+.language{
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+    align-items: center;
+
+}
+.type{
+    width: 192px;
+    height: 84px;
+}
+.h_free{
+    padding-top: 50px;
+    padding-left: 15px;
+    padding-bottom: 20px;
+}
+.photo{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+}
+.picture{
+        display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+}
+.under_bottom{
+            display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+}
+.lorem{
+                display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+}
+.eamil{
+    display: flex;
+
+}
+footer{
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px;
+}
